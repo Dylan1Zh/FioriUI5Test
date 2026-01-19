@@ -1,0 +1,40 @@
+{
+    "Invoices":[
+        {
+            "InvoiceID": "INV002",
+            "CustomerName": "Jane",
+            "Amount": 345.123,
+            "Status": "C"
+        },
+        {
+            "InvoiceID": "INV001",
+            "CustomerName": "John Doe",
+            "Amount": 123435.1999,
+            "Status": "C"
+        },
+        {
+            "InvoiceID": "INV009",
+            "CustomerName": "Jane Smith",
+            "Amount": 999.00,
+            "Status": "B"
+        },
+        {
+            "InvoiceID": "INV06",
+            "CustomerName": "Alice Johnson",
+            "Amount": 888.00,
+            "Status": "A"
+        },  
+        {
+            "InvoiceID": "INV001",
+            "CustomerName": "John Doe",
+            "Amount": 1333.1999,
+            "Status": "C"
+        },
+        {
+            "InvoiceID": "INV002",
+            "CustomerName": "Jane",
+            "Amount": 444.00,
+            "Status": "B"
+        }
+    ]
+}

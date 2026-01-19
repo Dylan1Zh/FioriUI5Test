@@ -1,0 +1,17 @@
+<mvc:View
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page
+		title="{i18n>detailPageTitle}">
+		<headerContent>
+			<Button
+					icon="sap-icon://action"
+					press=".onOpenDialog"/>
+		</headerContent>
+		<ObjectHeader
+			title="Invoice"/>
+		<content>
+			<mvc:XMLView viewName="sap.ui5.walkthrough.view.HelloPanel"/>
+		</content>
+	</Page>
+</mvc:View>

@@ -1,0 +1,52 @@
+{
+    "Invoices":[
+        {
+            "InvoiceID": "INV001",
+            "CustomerName": "John Doe",
+            "Amount": 150.00,
+            "Status": "Paid",
+            "items":[
+                {
+                    "posnr": 10,
+                    "Material": "mat1"
+                },
+                {
+                    "posnr": 20,
+                    "Material": "mat2"
+                }
+            ]
+        },
+        {
+            "InvoiceID": "INV002",
+            "CustomerName": "Jane Smith",
+            "Amount": 200.00,
+            "Status": "Pending",
+            "items":[
+                {
+                    "posnr": 30,
+                    "Material": "mat3"
+                },
+                {
+                    "posnr": 40,
+                    "Material": "mat4"
+                }
+            ]
+        },
+        {
+            "InvoiceID": "INV003",
+            "CustomerName": "Alice Johnson",
+            "Amount": 300.00,
+            "Status": "Overdue",
+            "items":[
+                {
+                    "posnr": 50,
+                    "Material": "mat5"
+                },
+                {
+                    "posnr": 60,
+                    "Material": "mat6"
+                }     
+            ]
+        }
+    ]
+}
